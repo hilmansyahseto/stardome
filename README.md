@@ -1,0 +1,2 @@
+# stardome
+EVERYONE FUN EVERYONE HAPPY
